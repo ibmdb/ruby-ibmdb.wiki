@@ -1,10 +1,10 @@
-    <a href="#Contributing_to_the_IBM_DB_Ruby_project">Contributing to the IBM_DB Ruby project</a>
-        <a href="#Overview">Overview</a>
-        <a href="#Why_Contribute?">Why Contribute?</a>
-        <a href="#General_Contributions_Requirements">General Contributions Requirements</a>
-        <a href="#Legal_Issues">Legal Issues</a>
-            <a href="#One-Time_Contributors">One-Time Contributors</a>
-            <a href="#Ongoing_Contributors">Ongoing Contributors</a>
+<a href="#Contributing_to_the_IBM_DB_Ruby_project">Contributing to the IBM_DB Ruby project</a>
+<a href="#Overview">Overview</a>
+<a href="#Why_Contribute?">Why Contribute?</a>
+<a href="#General_Contributions_Requirements">General Contributions Requirements</a>
+<a href="#Legal_Issues">Legal Issues</a>
+<a href="#One-Time_Contributors">One-Time Contributors</a>
+<a href="#Ongoing_Contributors">Ongoing Contributors</a>
 
 <a name="Contributing_to_the_IBM_DB_Ruby_project"></a>Contributing to the IBM_DB Ruby project<a href="#Contributing_to_the_IBM_DB_Ruby_project"></a>
 <a name="Overview"></a>Overview<a href="#Overview"></a>
