@@ -8,8 +8,8 @@
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#Ongoing_Contributors">Ongoing Contributors</a><br>
 </p>
 
-<a name="Contributing_to_the_IBM_DB_Ruby_project"></a>Contributing to the IBM_DB Ruby project<a href="#Contributing_to_the_IBM_DB_Ruby_project"></a><br>
-<a name="Overview"></a>Overview<a href="#Overview"></a><br>
+<a name="Contributing_to_the_IBM_DB_Ruby_project"></a><h3>Contributing to the IBM_DB Ruby project</h3><a href="#Contributing_to_the_IBM_DB_Ruby_project"></a><br>
+<a name="Overview"></a><h3>Overview</h3><a href="#Overview"></a><br>
 
 This section provides the guidelines for contributing code to the IBM_DB Ruby project.
 
@@ -18,23 +18,23 @@ This section provides the guidelines for contributing code to the IBM_DB Ruby pr
 2. General Contribution Requirements section discusses the conditions a contribution needs to satisfy in order to be considered for inclusion.
 
 3. Legal Issues section discusses the legal implications of your contribution.
-<a name="Why_Contribute"></a>Why Contribute<a href="#Why_Contribute"></a><br>
+<a name="Why_Contribute"></a><h3>Why Contribute</h3><a href="#Why_Contribute"></a><br>
 
 IBM_DB Ruby project allows Ruby based applications to use DB2 and Informix (IDS) Data Servers. Our goal is to provide top of the line support on all widely used platforms. By contributing your code to IBM_DB Ruby project, you will get the benefit of continuing improvement by the team and the community, as well as testing and multi-platform portability. In addition, it saves you from having to re-merge your own additions into IBM_DB each time you upgrade to a new release.
-<a name="General_Contributions_Requirements"></a>General Contributions Requirements<a href="#General_Contributions_Requirements"></a><br>
+<a name="General_Contributions_Requirements"></a><h3>General Contributions Requirements</h3><a href="#General_Contributions_Requirements"></a><br>
 
 We will be glad to take a look at the code you wish to contribute to IBM_DB Ruby project. We cannot guarantee that the code will be included. Contributions of general interest and written according to the following guidelines have a better chance of becoming a part of IBM_DB Ruby project. For any significant new functionality, contact the IBM_DB Ruby project development team through IBM_DB Ruby git hub page ( https://github.com/ibmdb/ruby-ibmdb/issues ) first, and discuss the features, design and scope of the possible contribution. This helps ensure that the contribution is expected and will be welcome, that it will fit in well with the rest of IBM_DB Ruby project, and that it does not overlap with other development work that may be underway. For Bug Fixes, open a defect in the IBM_DB Ruby git hub issues page https://github.com/ibmdb/ruby-ibmdb/issues and attach your patch to it. While you are considering contributing code to IBM_DB Ruby project, make sure that the legal terms are acceptable to you and your organization. Here are several things to keep in mind when developing a potential contribution to the IBM_DB Ruby project: 1. During implementation, try to mimic the style already present in the IBM_DB Ruby project source code. 2. Always provide enough test code and test cases. It is endeavor that the drivers/adapters are well tested. Make sure that your tests are integrated into test suite. New tests and the complete test suite should pass or give expected results. 3. Test on more than one platform. It is good to combine testing on Windows with testing on Linux, Mac OS X or another Unix platform. It is always good to try to mix big and little endian platforms. 4. Each contribution should contain everything that will allow building, testing and running IBM_DB with the contribution. This usually includes: source code, build files and test files.
-<a name="Legal_Issues"></a>Legal Issues<a href="#Legal_Issues"></a><br>
+<a name="Legal_Issues"></a><h3>Legal Issues</h3><a href="#Legal_Issues"></a><br>
 
     In order for your code to be contributed, you need to assign to IBM joint copyright ownership in the contribution. You retain joint ownership in the contribution without restriction. (For the complete set of terms, please see the forms mentioned below.) 
 
 The sections below describe two processes, for one-time and ongoing contributors. In either case, please sign the form(s) and send the scanned copy to IBM (opendev@us.ibm.com) for review. After review, IBM team will look at the code for evaluation. Please consult a legal representative if you do not understand the implications of the copyright assignment.
-<a name="One-Time_Contributors"></a>One-Time Contributors<a href="#One-Time_Contributors"></a><br>
+<a name="One-Time_Contributors"></a><h3>One-Time Contributors</h3><a href="#One-Time_Contributors"></a><br>
 
 If you would like to make a contribution only once or infrequently, please use the IBM_DB Ruby Joint Copyright Assignment – onetime contribution form. The contribution will be identified by a bug ID which is unique to the contribution and entered into the form. Therefore, please make sure that there is an appropriate bug (or Request For Enhancement) in the IBM_DB Ruby git issues database (https://github.com/ibmdb/ruby-ibmdb/issues), or submit one.
 
 The code contribution will be evaluated by IBM team. The IBM team may request updates, for example for better conformance with the IBM design principles, coding and testing guidelines, or performance. Such updates can be contributed without exchanging another form: An IBM team member commits related materials into the git  repository using the same bug ID that was entered into the copyright assignment form.
-<a name="Ongoing_Contributors"></a>Ongoing Contributors<a href="#Ongoing_Contributors"></a><br>
+<a name="Ongoing_Contributors"></a><h3>Ongoing Contributors</h3><a href="#Ongoing_Contributors"></a><br>
 
 If you are interested in making frequent contributions to the IBM_DB Ruby project, then the IBM team may agree to invite you as an ongoing contributor. Ongoing contributors may be individuals but are more typically expected to be companies with one or more people (“authors”) writing different parts of one or more contributions.
 
