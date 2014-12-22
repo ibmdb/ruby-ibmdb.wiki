@@ -1,11 +1,11 @@
 <p>
 <a href="#Contributing_to_the_IBM_DB_Ruby_project">Contributing to the IBM_DB Ruby project</a><br>
-    &nbsp&nbsp&nbsp&nbsp<a href="#Overview">Overview</a><br>
-    &nbsp&nbsp&nbsp&nbsp<a href="#Why_Contribute?">Why Contribute?</a><br>
-    &nbsp&nbsp&nbsp&nbsp<a href="#General_Contributions_Requirements">General Contributions Requirements</a><br>
-    &nbsp&nbsp&nbsp&nbsp<a href="#Legal_Issues">Legal Issues</a><br>
-        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<a href="#One-Time_Contributors">One-Time Contributors</a><br>
-        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<a href="#Ongoing_Contributors">Ongoing Contributors</a><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="#Overview">Overview</a><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="#Why_Contribute?">Why Contribute?</a><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="#General_Contributions_Requirements">General Contributions Requirements</a><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="#Legal_Issues">Legal Issues</a><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#One-Time_Contributors">One-Time Contributors</a><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#Ongoing_Contributors">Ongoing Contributors</a><br>
 </p>
 
 <a name="Contributing_to_the_IBM_DB_Ruby_project"></a>Contributing to the IBM_DB Ruby project<a href="#Contributing_to_the_IBM_DB_Ruby_project"></a>
