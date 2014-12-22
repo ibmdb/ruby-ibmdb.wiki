@@ -15,11 +15,11 @@
 
 This section provides the guidelines for contributing code to the IBM_DB Ruby project.
 
-1. Why Contribute? section discusses the benefits of contributing code to IBM_DB Ruby project.
+1. <a href="#Why_Contribute">Why Contribute?</a> section discusses the benefits of contributing code to IBM_DB Ruby project.
 
-2. General Contribution Requirements section discusses the conditions a contribution needs to satisfy in order to be considered for inclusion.
+2. <a href="#General_Contributions_Requirements">General Contributions Requirements</a> section discusses the conditions a contribution needs to satisfy in order to be considered for inclusion.
 
-3. Legal Issues section discusses the legal implications of your contribution.
+3. <a href="#Legal_Issues">Legal Issues</a> section discusses the legal implications of your contribution.
 
 <a name="Why_Contribute"></a><h3>Why Contribute</h3><a href="#Why_Contribute"></a><br>
 
