@@ -8,8 +8,10 @@
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#Ongoing_Contributors">Ongoing Contributors</a><br>
 </p>
 
-<a name="Contributing_to_the_IBM_DB_Ruby_project"></a><h3>Contributing to the IBM_DB Ruby project</h3><a href="#Contributing_to_the_IBM_DB_Ruby_project"></a><br>
+<p>
+<a name="Contributing_to_the_IBM_DB_Ruby_project"></a><h3>Contributing to the IBM_DB Ruby project</h3><a href="#Contributing_to_the_IBM_DB_Ruby_project"></a>
 <a name="Overview"></a><h3>Overview</h3><a href="#Overview"></a><br>
+</p>
 
 This section provides the guidelines for contributing code to the IBM_DB Ruby project.
 
@@ -18,6 +20,7 @@ This section provides the guidelines for contributing code to the IBM_DB Ruby pr
 2. General Contribution Requirements section discusses the conditions a contribution needs to satisfy in order to be considered for inclusion.
 
 3. Legal Issues section discusses the legal implications of your contribution.
+
 <a name="Why_Contribute"></a><h3>Why Contribute</h3><a href="#Why_Contribute"></a><br>
 
 IBM_DB Ruby project allows Ruby based applications to use DB2 and Informix (IDS) Data Servers. Our goal is to provide top of the line support on all widely used platforms. By contributing your code to IBM_DB Ruby project, you will get the benefit of continuing improvement by the team and the community, as well as testing and multi-platform portability. In addition, it saves you from having to re-merge your own additions into IBM_DB each time you upgrade to a new release.
